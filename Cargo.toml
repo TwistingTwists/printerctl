@@ -1,0 +1,13 @@
+[package]
+name = "printerctl"
+version = "0.1.0"
+edition = "2021"
+description = "Composable CLI to detect, test, and print to a network printer one page at a time"
+
+[[bin]]
+name = "printerctl"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+strip = true
